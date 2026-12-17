@@ -1,3 +1,9 @@
+Version 1.0.0 (Spree 6.1):
+ - Spree 6.1 only; spree_admin, ERB panel, Stimulus and importmap removed
+ - POST /api/v3/store/availability_notifications (guest + customer, variant by id or SKU/options)
+ - Back-in-stock trigger moved from the host app into the gem (StockLevel), NotifyJob and a Liquid e-mail
+ - Admin API: grouped list, details, CSV export; permission scope availability_notifications
+
 Version 0.2.0:
 
 

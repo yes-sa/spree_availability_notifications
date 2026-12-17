@@ -18,7 +18,8 @@ This is a Availability notifications extension for [Spree Commerce](https://spre
 
 3. Restart your server
 
-  If your server was running, restart it so that it can find the assets properly.
+Spree 6.1+ only (Store API v3, Admin API, Liquid e-mails). See `docs/SPREE6.md` for the design and
+`docs/SPREE6-HOST.md` for what the host app and the Next.js storefront have to do.
 
 ## Developing
 
@@ -26,7 +27,9 @@ This is a Availability notifications extension for [Spree Commerce](https://spre
 
     ```bash
     bundle update
-    bundle exec rake test_app
+    DB=postgres NO_MIGRATE=1 bundle exec rake test_app
+    # point spec/dummy/config/database.yml at your test database, then
+    RAILS_ENV=test bundle exec rake -f spec/dummy/Rakefile db:create db:migrate
     ```
 
 2. Add your new code
