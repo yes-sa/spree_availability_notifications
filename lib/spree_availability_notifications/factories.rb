@@ -1,6 +1,7 @@
 FactoryBot.define do
-  # Define your Spree extensions Factories within this file to enable applications, and other extensions to use and override them.
-  #
-  # Example adding this to your spec_helper will load these Factories for use:
-  # require 'spree_availability_notifications/factories'
+  factory :availability_notification, class: 'SpreeAvailabilityNotifications::AvailabilityNotification' do
+    sequence(:receiver_email) { |n| "subscriber#{n}@example.com" }
+    variant { create(:variant) }
+    variant_options { {} }
+  end
 end

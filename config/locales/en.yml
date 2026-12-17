@@ -1,6 +1,17 @@
 ---
 en:
   spree:
+    availability_notification_mailer:
+      back_in_stock_email:
+        action: View the product
+        disclaimer: You received this e-mail because you asked to be notified when
+          this product becomes available. We will not send it again.
+        heading: Back in stock
+        message: Good news! %{product_name}, which you asked us about, is available
+          again.
+        message_copy_link: 'If the button does not work, copy this link into your
+          browser:'
+        subject: "%{product_name} is available again"
     availability_notifications:
       errors:
         invalid_email: Is not a valid email address

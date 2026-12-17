@@ -10,7 +10,7 @@ module SpreeAvailabilityNotifications
               presence: true,
               format: {
                 with: EMAIL_REGEXP,
-                message: I18n.t('spree.availability_notifications.errors.invalid_email')
+                message: ->(*) { I18n.t('spree.availability_notifications.errors.invalid_email') }
               }
 
     # Define if any sync with an outer system is needed

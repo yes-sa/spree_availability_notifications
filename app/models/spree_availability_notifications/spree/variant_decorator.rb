@@ -10,7 +10,3 @@ module SpreeAvailabilityNotifications
     end
   end
 end
-
-if Spree::Variant.included_modules.exclude?(SpreeAvailabilityNotifications::Spree::VariantDecorator)
-  Spree::Variant.prepend SpreeAvailabilityNotifications::Spree::VariantDecorator
-end

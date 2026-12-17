@@ -1,0 +1,13 @@
+---
+subject: "{{ 'availability_notification_mailer.back_in_stock_email.subject' | t: product_name: product.name }}"
+---
+<mj-section>
+  <mj-column css-class="hero">
+    <mj-text mj-class="heading">{{ 'availability_notification_mailer.back_in_stock_email.heading' | t }}</mj-text>
+    <mj-text mj-class="lead">{{ 'availability_notification_mailer.back_in_stock_email.message' | t: product_name: product.name }}</mj-text>
+    {% for option in variant.options %}<mj-text mj-class="lead" padding="4px 0 0">{{ option.name }}: {{ option.value }}</mj-text>{% endfor %}
+    <mj-button href="{{ product.url }}">{{ 'availability_notification_mailer.back_in_stock_email.action' | t }}</mj-button>
+    <mj-text mj-class="note">{{ 'availability_notification_mailer.back_in_stock_email.message_copy_link' | t }}<br /><a href="{{ product.url }}">{{ product.url }}</a></mj-text>
+    <mj-text mj-class="note" padding="16px 0 0">{{ 'availability_notification_mailer.back_in_stock_email.disclaimer' | t }}</mj-text>
+  </mj-column>
+</mj-section>

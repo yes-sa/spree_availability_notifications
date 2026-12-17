@@ -20,9 +20,8 @@ Gem::Specification.new do |s|
   s.require_path = 'lib'
   s.requirements << 'none'
 
-  spree_version = '< 6.0'
-  s.add_dependency 'spree', spree_version
-  s.add_dependency 'spree_admin', spree_version
+  # Spree 6 ships no Rails storefront and no Rails admin: the API (spree_api)
+  # and the e-mail system (spree_emails) come with the `spree` meta gem.
+  s.add_dependency 'spree', '~> 6.1'
 
-  s.add_development_dependency 'spree_dev_tools'
 end
