@@ -46,7 +46,7 @@ module Spree
 
           # GET /api/v3/admin/availability_notifications/export(.csv)?range=...
           def export
-            csv = CSV.generate do |out|
+            csv = ::CSV.generate do |out|
               out << %w[variant_id sku name variant_options receiver_email created_at synced_at]
               dated_scope.joins(:variant).where(variant_id: store_variants.select(:id)).includes(variant: :product)
                          .order(:created_at).find_each do |notification|
